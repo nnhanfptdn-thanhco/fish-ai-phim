@@ -1,0 +1,24 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fishGrad" x1="8" y1="16" x2="56" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="55%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#090d16" />
+  <rect x="1" y="1" width="62" height="62" rx="15" stroke="#22d3ee" stroke-opacity="0.24" stroke-width="1.5" />
+  <path
+    d="M17.5 32L9 22.5C12.5 26 14 29 14 32C14 35 12.5 38 9 41.5L17.5 32Z"
+    fill="url(#fishGrad)"
+  />
+  <path
+    d="M16 32C21.2 21.5 31.8 16.5 43.2 19.8C48.8 21.4 53 26.2 55 32C53 37.8 48.8 42.6 43.2 44.2C31.8 47.5 21.2 42.5 16 32Z"
+    fill="url(#fishGrad)"
+  />
+  <path
+    d="M32 25.5L43 32L32 38.5V25.5Z"
+    fill="#090d16"
+  />
+  <circle cx="47.5" cy="28" r="1.8" fill="#f8fafc" />
+</svg>
