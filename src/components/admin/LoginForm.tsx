@@ -1,7 +1,6 @@
 'use client';
 
 import { useState, type FormEvent } from 'react';
-import { useRouter } from 'next/navigation';
 import { AlertTriangle, Eye, EyeOff, Lock, LogIn } from 'lucide-react';
 import { createClient } from '@/lib/supabase/client';
 import { FishLogo } from '@/components/FishLogo';
@@ -11,7 +10,6 @@ interface LoginFormProps {
 }
 
 export function LoginForm({ configured }: LoginFormProps) {
-  const router = useRouter();
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [showPassword, setShowPassword] = useState(false);
@@ -43,8 +41,9 @@ export function LoginForm({ configured }: LoginFormProps) {
       return;
     }
 
-    router.push('/admin');
-    router.refresh();
+    setPassword('');
+    setLoading(false);
+    window.location.assign('/admin');
   };
 
   return (

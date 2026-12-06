@@ -72,8 +72,7 @@ export function AdminDashboard({
     if (supabase) {
       await supabase.auth.signOut();
     }
-    router.push('/admin/login');
-    router.refresh();
+    window.location.assign('/admin/login');
   };
 
   const handleDeleteMovie = async () => {
